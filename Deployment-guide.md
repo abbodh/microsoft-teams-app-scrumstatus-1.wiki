@@ -1,0 +1,1 @@
+[![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-app-scrumstatus/wiki/images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fabbodh%2Fmicrosoft-teams-app-scrumstatus-1%2Fmaster%2FDeployment%2Fazuredeploy.json)
